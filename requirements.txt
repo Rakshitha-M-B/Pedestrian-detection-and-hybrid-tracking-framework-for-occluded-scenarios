@@ -1,0 +1,33 @@
+# Python dependencies for the pedestrian detection and tracking implementation
+# Detection Models: YOLOv5s, YOLOv8n, YOLOv8s, YOLOv9c, YOLOv11n, YOLOv11s
+# Tracking Models: ByteTrack, BoT-SORT, DeepSORT, OC-SORT, Proposed Hybrid (BoT-SORT + DeepSORT)
+
+numpy==1.26.4
+opencv-python
+pandas
+matplotlib
+scikit-learn
+PyYAML
+tqdm
+Pillow
+scipy
+requests
+psutil
+seaborn
+
+torch
+torchvision
+
+ultralytics
+motmetrics
+deep-sort-realtime
+filterpy
+lapx
+
+boxmot==10.0.43
+ftfy
+gdown
+GitPython
+loguru
+yacs
+thop
